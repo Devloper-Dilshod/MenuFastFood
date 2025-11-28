@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Chizburger Classic",
+        "description": "200gr mol go'shti, ikki qavat pishloq, yangi bodring, pomidor va maxsus sous. Restoranimiz xiti!",
+        "price": 42000,
+        "image": "https://доставка-макотто.рф/wp-content/uploads/2020/12/2-j-chizbur.jpg",
+        "category": "burgerlar"
+    },
+    {
+        "id": 2,
+        "name": "Chicken Lavash",
+        "description": "Mayin xamir, tovuq go'shti, kartoshka fri, salat bargi va qarsildoq sous. Tovuqli taomlar ichra eng yaxshisi.",
+        "price": 35000,
+        "image": "https://maxway.uz/_next/image?url=https%3A%2F%2Fcdn.delever.uz%2Fdelever%2Fa9869c58-27c0-475b-bea5-c3ada79c14f9&w=3840&q=75",
+        "category": "lavashlar"
+    },
+    {
+        "id": 3,
+        "name": "Coca-Cola (1.5L)",
+        "description": "Muzdek Coca-Cola. Katta o'lcham, to'rt kishilik oila uchun ideal.",
+        "price": 18000,
+        "image": "https://images.uzum.uz/cia493tenntd8rfc2s40/original.jpg",
+        "category": "ichimliklar"
+    },
+    {
+        "id": 4,
+        "name": "Fri (Katta)",
+        "description": "Eng yaxshi kartoshkadan tayyorlangan, katta porsiya fri. Ketchap bilan beriladi.",
+        "price": 15000,
+        "image": "https://genacvale.am/wp-content/uploads/2021/04/Fri.webp",
+        "category": "qo'shimchalar"
+    },
+    {
+        "id": 5,
+        "name": "Pepperoni Pitsa (30sm)",
+        "description": "Achchiq pepperoni, mozzarella pishlog'i va pomidor sousi. O'tkir ta'm sevuvchilar uchun.",
+        "price": 85000,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcb5g1O-h4Fy3AuaQNGOl9suwuXL6buPr_Eg&s",
+        "category": "pitsalar"
+    }
+]
